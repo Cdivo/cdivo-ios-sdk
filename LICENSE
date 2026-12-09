@@ -1,0 +1,36 @@
+CDIVO iOS SDK (CdivoSDK)
+Copyright (c) 2026 IRemitify Ltd, trading as CDIVO. All rights reserved.
+
+This software is licensed, not sold. Your use of it is subject to the CDIVO
+Terms and Conditions (https://www.cdivo.com/terms-and-conditions) or, where
+your organisation has one, its signed agreement with CDIVO, which prevails.
+
+1. What you may do. You may include the CdivoSDK binary, unmodified, in your
+   own applications and distribute it as part of them, for the sole purpose
+   of using CDIVO identity verification services, including CDIVO's sandbox.
+
+2. What you may not do. Except where applicable law expressly allows it:
+   (a) modify, decompile, disassemble or reverse engineer the SDK, or try to
+       derive its source code;
+   (b) use the SDK, or any part of it, with a service other than CDIVO's;
+   (c) sell, sublicense or distribute the SDK on its own, other than inside
+       your application;
+   (d) remove or change this notice or any other proprietary notice in it.
+
+3. Third-party components. The SDK bundles the Inter and Sora typefaces,
+   licensed under the SIL Open Font License 1.1 (Inter-OFL.txt and
+   Sora-OFL.txt, inside the framework's resource bundle). That licence, not
+   this one, governs them.
+
+4. Ending. This licence ends automatically if you break its terms, or when
+   your right to use CDIVO services ends. You must then stop distributing new
+   builds of your application that contain the SDK.
+
+THE SDK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL IREMITIFY LTD OR
+CDIVO BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SDK OR ITS USE, EXCEPT AS YOUR AGREEMENT WITH CDIVO PROVIDES.
+
+Questions: info@cdivo.com
