@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CdivoSDK",
-            url: "https://github.com/Cdivo/cdivo-ios-sdk/releases/download/0.1.0/CdivoSDK.xcframework.zip",
-            checksum: "8ae8a38c75c09889edb5ff2b1de3c5407c6df06d5c578e34ec0ba4e34cfafb2e"
+            url: "https://github.com/Cdivo/cdivo-ios-sdk/releases/download/0.1.1/CdivoSDK.xcframework.zip",
+            checksum: "d1bd7cb8823d74fe7eec38f603f8862ee743b2aaf4a9e743020a664b94d97ff9"
         ),
     ]
 )

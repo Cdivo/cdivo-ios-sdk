@@ -48,14 +48,14 @@ In Xcode, choose **File → Add Package Dependencies…**, enter
 https://github.com/Cdivo/cdivo-ios-sdk
 ```
 
-choose **Up to Next Minor Version** from `0.1.0`, and add the **CdivoSDK**
+choose **Up to Next Minor Version** from `0.1.1`, and add the **CdivoSDK**
 library to your app target.
 
 Or in a `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/Cdivo/cdivo-ios-sdk", .upToNextMinor(from: "0.1.0")),
+    .package(url: "https://github.com/Cdivo/cdivo-ios-sdk", .upToNextMinor(from: "0.1.1")),
 ],
 targets: [
     .target(name: "YourApp", dependencies: [
